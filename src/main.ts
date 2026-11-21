@@ -3,6 +3,7 @@ import { FilesetResolver, PoseLandmarker } from "@mediapipe/tasks-vision"
 import type { NormalizedLandmark } from "@mediapipe/tasks-vision"
 
 import { type Phase, step } from "./repCounter"
+type Sample = { t: number; angle: number; phase: Phase; visible: boolean }
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
 <h1>Curl Tracker</h1>
@@ -25,6 +26,7 @@ if (!video) throw new Error("No element with id camera_video")
 if (!canvas) throw new Error("No element with id overlay")
 
 let recording = false
+const samples: Sample[] = []
 
 if (import.meta.env.DEV) {
   const recordBtn = document.createElement("button")
@@ -129,8 +131,9 @@ const loop = () => {
       
       const angle = angleAt(shoulderPixels, elbowPixels, wristPixels)
       statusEl.textContent += ` angle: ${angle.toFixed(1)}`
-      
-      if(shoulder.visibility > 0.5 && elbow.visibility > 0.5 && wrist.visibility > 0.5) {
+      const visible = shoulder.visibility > 0.5 && elbow.visibility > 0.5 && wrist.visibility > 0.5
+
+      if(visible) {
         const [newPhase, repIncrement] = step(phase, angle)
         if(repIncrement) {
           reps += 1
@@ -140,6 +143,11 @@ const loop = () => {
       }
       else {
         statusEl.textContent += " arm not visible"
+      }
+
+      if(recording) {
+        samples.push({ t: video.currentTime, angle, phase, visible })
+        statusEl.textContent += ` samples: ${samples.length}`
       }
 
     }
