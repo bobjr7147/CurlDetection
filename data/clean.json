@@ -1,0 +1,6440 @@
+[
+  {
+    "t": 64.319437,
+    "angle": 148.8255214437963,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.339521,
+    "angle": 147.22547920523354,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.361727,
+    "angle": 146.17526506290338,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.381576,
+    "angle": 146.6230028914747,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.402093,
+    "angle": 146.13605329617218,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.42382,
+    "angle": 146.66476639889606,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.44461,
+    "angle": 147.27060238555438,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.466522,
+    "angle": 147.6811557113742,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.487091,
+    "angle": 148.6369498611098,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.509219,
+    "angle": 148.55976573712016,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.531522,
+    "angle": 147.42091197216072,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.551978,
+    "angle": 147.65126948488094,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.573596,
+    "angle": 147.06748506735428,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.595993,
+    "angle": 147.31113378498245,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.616397,
+    "angle": 147.55263293295408,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.636936,
+    "angle": 148.413355577447,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.662095,
+    "angle": 148.03918095884924,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.681982,
+    "angle": 148.3508526390961,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.703377,
+    "angle": 148.54399461603933,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.724678,
+    "angle": 147.81229413207055,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.745721,
+    "angle": 147.62806729034864,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.766781,
+    "angle": 147.62549170816217,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.787846,
+    "angle": 147.07969645187669,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.808575,
+    "angle": 146.23144397738167,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.829378,
+    "angle": 145.4294308571461,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.850236,
+    "angle": 145.1888345830868,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.873106,
+    "angle": 143.52102070557217,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.897867,
+    "angle": 143.148698638071,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.91793,
+    "angle": 144.37586745090556,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.939131,
+    "angle": 144.12436367507544,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.960216,
+    "angle": 144.60432937064175,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 64.979897,
+    "angle": 143.35819148216032,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.002213,
+    "angle": 142.96856766808307,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.022664,
+    "angle": 141.82184376780603,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.042877,
+    "angle": 142.1297158592194,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.064108,
+    "angle": 143.3410837083508,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.086559,
+    "angle": 142.4675365689108,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.107543,
+    "angle": 142.99256876154533,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.131146,
+    "angle": 143.7799676701191,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.15284,
+    "angle": 144.00041121578624,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.17286,
+    "angle": 143.92128215681734,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.194668,
+    "angle": 144.3973648151116,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.216381,
+    "angle": 145.99175148708915,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.236875,
+    "angle": 145.8139909714223,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.258464,
+    "angle": 146.8601450272043,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.27965,
+    "angle": 147.02034756234661,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.300394,
+    "angle": 148.0913161073782,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.321938,
+    "angle": 147.6172644697186,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.344743,
+    "angle": 148.04754997871322,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.365338,
+    "angle": 148.43132452012867,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.386223,
+    "angle": 148.66658008878653,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.407052,
+    "angle": 149.194194683658,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.427906,
+    "angle": 149.5114724049476,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.449454,
+    "angle": 149.78455816765165,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.470159,
+    "angle": 151.0742294619123,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.4914,
+    "angle": 152.09506050972544,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.5128,
+    "angle": 152.01506750403894,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.534441,
+    "angle": 152.59608559231046,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.557157,
+    "angle": 151.60412212087795,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.577193,
+    "angle": 151.39241052550142,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.598705,
+    "angle": 151.3503511510584,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.619791,
+    "angle": 150.96299416329742,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.639818,
+    "angle": 150.63427748021192,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.660969,
+    "angle": 150.23907878723452,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.681997,
+    "angle": 148.95360545667998,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.702912,
+    "angle": 148.2957751992544,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.723693,
+    "angle": 146.82442955075064,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.744456,
+    "angle": 146.94665389330996,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.767418,
+    "angle": 146.40605358583778,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.788798,
+    "angle": 148.04429532617002,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.809423,
+    "angle": 148.26859219219207,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.832487,
+    "angle": 146.4639271163311,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.852407,
+    "angle": 145.6863054128258,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.872652,
+    "angle": 148.05697336374627,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.893693,
+    "angle": 149.43426399508678,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.913978,
+    "angle": 150.38736118023175,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.935055,
+    "angle": 150.13235053250096,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.956318,
+    "angle": 149.9538834105499,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 65.977159,
+    "angle": 150.3521944640243,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.000896,
+    "angle": 149.4953088548591,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.02189,
+    "angle": 146.40180292699358,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.042161,
+    "angle": 146.36754206592477,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.06297,
+    "angle": 146.11280727549487,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.08393,
+    "angle": 146.59476234532733,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.106509,
+    "angle": 147.45940528649692,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.128276,
+    "angle": 149.81080765017836,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.148264,
+    "angle": 149.92574439883347,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.169667,
+    "angle": 149.6542854642928,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.19305,
+    "angle": 148.7083318200577,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.214078,
+    "angle": 148.4029055052483,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.234525,
+    "angle": 148.73785004840866,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.255747,
+    "angle": 143.52018922475347,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.275778,
+    "angle": 144.4450758808932,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.296082,
+    "angle": 142.04661742539025,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.316361,
+    "angle": 138.15454477153514,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.339467,
+    "angle": 139.78996070519352,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.362581,
+    "angle": 141.39043199599521,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.382856,
+    "angle": 142.34010843787584,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.404387,
+    "angle": 143.48591452284316,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.42738,
+    "angle": 144.77980682741412,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.450566,
+    "angle": 145.92052460939018,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.47197,
+    "angle": 147.37939337677335,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.492918,
+    "angle": 147.8791640709581,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.514966,
+    "angle": 147.94822266269216,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.538293,
+    "angle": 149.65992303579043,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.558847,
+    "angle": 149.60713009887232,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.578722,
+    "angle": 149.3416537663185,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.599185,
+    "angle": 150.79790135664857,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.618845,
+    "angle": 150.88986216303846,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.641025,
+    "angle": 150.34965319415045,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.662207,
+    "angle": 150.59996293760707,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.682413,
+    "angle": 151.46119500932673,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.70327,
+    "angle": 151.07171583127518,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.727069,
+    "angle": 151.1511224554944,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.747528,
+    "angle": 151.86085050399643,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.76885,
+    "angle": 151.9252332359977,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.789935,
+    "angle": 149.8822658357672,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.810121,
+    "angle": 149.82477726167878,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.832109,
+    "angle": 151.31806803433406,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.853794,
+    "angle": 149.98259731631111,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.874789,
+    "angle": 149.80417546594475,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.895741,
+    "angle": 149.46387305065193,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.915935,
+    "angle": 150.46144816463718,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.936994,
+    "angle": 149.37192193858218,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.957417,
+    "angle": 149.81036605575474,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 66.978843,
+    "angle": 148.93737105836067,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.000059,
+    "angle": 149.68169393045167,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.021108,
+    "angle": 146.54330974116607,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.043549,
+    "angle": 147.63384737401742,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.066035,
+    "angle": 148.44450834930154,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.086688,
+    "angle": 149.43373832550205,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.106498,
+    "angle": 149.97184745827283,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.128041,
+    "angle": 150.5689661018341,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.149057,
+    "angle": 150.6281855837816,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.169516,
+    "angle": 150.5578010430764,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.190946,
+    "angle": 149.70181817753212,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.211715,
+    "angle": 149.39027857852864,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.23296,
+    "angle": 148.7832730356829,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.255006,
+    "angle": 148.8337608375658,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.275317,
+    "angle": 148.73841030396983,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.296582,
+    "angle": 147.98741581822424,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.31633,
+    "angle": 148.04823579676875,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.337609,
+    "angle": 149.19401690736115,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.357637,
+    "angle": 149.1014997371371,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.378702,
+    "angle": 148.54268045343446,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.399189,
+    "angle": 148.38536836707001,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.420087,
+    "angle": 147.96922597143376,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.440989,
+    "angle": 145.14974784077603,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.461965,
+    "angle": 138.88007640589802,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.482698,
+    "angle": 137.24681657405068,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.503187,
+    "angle": 134.5205021699849,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.526225,
+    "angle": 130.40502738345913,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.547131,
+    "angle": 130.36500319165802,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.567756,
+    "angle": 128.33744654533183,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.589768,
+    "angle": 124.4057020017929,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.609783,
+    "angle": 123.54648534295536,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.631603,
+    "angle": 118.58850111669034,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.652256,
+    "angle": 109.94354705185447,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.673236,
+    "angle": 108.98505089948912,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.694381,
+    "angle": 109.47322340725277,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.714672,
+    "angle": 107.4815253856048,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.737904,
+    "angle": 100.03905233231546,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.760002,
+    "angle": 98.93514248527288,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.780436,
+    "angle": 91.83727327343966,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.802774,
+    "angle": 85.6451901193994,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.825197,
+    "angle": 80.1154906980884,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.845401,
+    "angle": 80.67195647586566,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.866281,
+    "angle": 76.51152474835595,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.888216,
+    "angle": 68.3184197204398,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.907708,
+    "angle": 66.39642644546812,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 67.928989,
+    "angle": 61.19803754401868,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 67.951186,
+    "angle": 60.29385900976342,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 67.973035,
+    "angle": 57.38645086808811,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 67.993648,
+    "angle": 52.41989508880124,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.01383,
+    "angle": 52.69297133566853,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.033431,
+    "angle": 51.27039311984326,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.055237,
+    "angle": 53.62692250151262,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.075541,
+    "angle": 53.26984728813272,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.095923,
+    "angle": 54.44855653193039,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.117058,
+    "angle": 57.05321480342502,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.138666,
+    "angle": 58.87171712311669,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.161692,
+    "angle": 59.74794312095403,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.181889,
+    "angle": 59.95821517542914,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.202696,
+    "angle": 61.129693337829856,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.222753,
+    "angle": 61.92678095371071,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.243794,
+    "angle": 65.33149819014638,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.265126,
+    "angle": 69.61721905920321,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.285615,
+    "angle": 69.92377284158762,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.306846,
+    "angle": 72.73362516296946,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.32917,
+    "angle": 75.90478012229556,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.351536,
+    "angle": 78.49238679976673,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.371337,
+    "angle": 81.12691599745847,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.394632,
+    "angle": 87.87118445187845,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.415208,
+    "angle": 88.54669985066072,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.434971,
+    "angle": 93.32961851131446,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.456747,
+    "angle": 99.84042922208515,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.477708,
+    "angle": 99.67843952217636,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.498955,
+    "angle": 105.45069262324266,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.520424,
+    "angle": 106.83935401558735,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.541473,
+    "angle": 108.99086547777762,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.56426,
+    "angle": 112.44512433671771,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.585284,
+    "angle": 109.2867746412696,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.607455,
+    "angle": 113.66232538872275,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.629063,
+    "angle": 118.78533384163579,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.648879,
+    "angle": 120.42911036689767,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.669788,
+    "angle": 128.80747330165994,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.691347,
+    "angle": 132.19911180275477,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.713038,
+    "angle": 133.3208668622206,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 68.73452,
+    "angle": 136.24173673816105,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.755309,
+    "angle": 140.94448572072235,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.775291,
+    "angle": 142.27713491527413,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.796527,
+    "angle": 137.60592181437855,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.818854,
+    "angle": 143.0220418562462,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.838979,
+    "angle": 140.89434585091456,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.85952,
+    "angle": 140.47565826823774,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.880563,
+    "angle": 139.1674485803517,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.901318,
+    "angle": 143.25216836715038,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.92159,
+    "angle": 145.28650029400586,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.944048,
+    "angle": 147.08806360480878,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.966539,
+    "angle": 149.12488661047027,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 68.988384,
+    "angle": 149.49890754405422,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.008989,
+    "angle": 144.6554486454856,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.032162,
+    "angle": 147.10618367644716,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.052233,
+    "angle": 147.67574708208963,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.072521,
+    "angle": 148.08142730386587,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.095474,
+    "angle": 142.20295968189097,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.115785,
+    "angle": 140.02475203736722,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.136854,
+    "angle": 138.71508978027708,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.158579,
+    "angle": 141.91673223530032,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.179094,
+    "angle": 143.42473185420738,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.200748,
+    "angle": 144.96332895212672,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.222275,
+    "angle": 145.25847381257287,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.24305,
+    "angle": 146.44191443692853,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.26511,
+    "angle": 146.28228338692895,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.287113,
+    "angle": 144.78418548172687,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.308734,
+    "angle": 142.30382340556906,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.329112,
+    "angle": 136.71668687239804,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.350281,
+    "angle": 135.6757384155022,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.372686,
+    "angle": 131.21129827183643,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.397259,
+    "angle": 132.2104142746824,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.418824,
+    "angle": 133.00055116449428,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.440703,
+    "angle": 128.43165575086147,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.466771,
+    "angle": 123.87314787468235,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.487808,
+    "angle": 122.10279861815175,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.507858,
+    "angle": 116.18455210497936,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.529939,
+    "angle": 112.67278196300333,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.550541,
+    "angle": 111.78579240638636,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.570453,
+    "angle": 111.38298234794345,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.592311,
+    "angle": 103.29262104519945,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.612691,
+    "angle": 101.32707290088794,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.633513,
+    "angle": 95.74669692048207,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.655878,
+    "angle": 90.22477798247515,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.677577,
+    "angle": 88.06180841686837,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.700228,
+    "angle": 82.20454652432676,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.721996,
+    "angle": 78.87384983655663,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.743742,
+    "angle": 75.07182511108478,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.765611,
+    "angle": 72.66404350315547,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.786653,
+    "angle": 70.39556029157606,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.808038,
+    "angle": 65.4706930890565,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 69.830064,
+    "angle": 59.48654289433655,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.849916,
+    "angle": 59.149754919014065,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.870866,
+    "angle": 57.29165923826818,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.892544,
+    "angle": 55.692611356011604,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.913002,
+    "angle": 56.59251293469847,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.935604,
+    "angle": 56.94869100775627,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.956498,
+    "angle": 57.23608509921273,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.976545,
+    "angle": 58.62781122121428,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 69.998829,
+    "angle": 59.13019570736459,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.019836,
+    "angle": 61.423778642282315,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.039997,
+    "angle": 60.80443877064881,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.061723,
+    "angle": 63.54260022656103,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.082864,
+    "angle": 58.30718236027567,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.103619,
+    "angle": 60.32231602633658,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.12471,
+    "angle": 63.13052172657819,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.147469,
+    "angle": 67.39135990205621,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.167438,
+    "angle": 70.80977775886295,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.18738,
+    "angle": 73.64355728916179,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.208357,
+    "angle": 77.45076842162679,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.229288,
+    "angle": 84.68899011585005,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.24895,
+    "angle": 86.21524215527108,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.270617,
+    "angle": 94.27655928972254,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.292227,
+    "angle": 102.18985581768524,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.312764,
+    "angle": 104.09999725809853,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.334335,
+    "angle": 108.48410054143858,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.35791,
+    "angle": 109.24055133545323,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.378692,
+    "angle": 111.31502715617655,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.399929,
+    "angle": 113.70372625226874,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.421836,
+    "angle": 118.58948044060378,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.442886,
+    "angle": 120.11409836238167,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.46369,
+    "angle": 127.3717512944218,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.483927,
+    "angle": 127.99095964894498,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.505421,
+    "angle": 130.76037833703225,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.526111,
+    "angle": 130.40611845866076,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.547688,
+    "angle": 134.2335799320926,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 70.570647,
+    "angle": 138.54446161830225,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.591356,
+    "angle": 139.2149234355246,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.611092,
+    "angle": 141.12490194557225,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.631815,
+    "angle": 141.2431421984973,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.65354,
+    "angle": 141.21324987162419,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.673949,
+    "angle": 146.00143724048675,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.694462,
+    "angle": 148.3227479674779,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.715785,
+    "angle": 150.4098110632934,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.737784,
+    "angle": 148.6037113387874,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.759499,
+    "angle": 146.73590306705148,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.77978,
+    "angle": 145.83539955146037,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.802356,
+    "angle": 142.6044916006181,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.823339,
+    "angle": 142.65980361234483,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.850444,
+    "angle": 140.52262557271823,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.87263,
+    "angle": 140.7775239109664,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.893198,
+    "angle": 141.1155267169988,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.913242,
+    "angle": 142.67152417782893,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.933667,
+    "angle": 141.78761854780998,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.954042,
+    "angle": 141.53936045022277,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.974683,
+    "angle": 141.9759774412171,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 70.997794,
+    "angle": 142.48362135633008,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.017889,
+    "angle": 141.55999417978066,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.039408,
+    "angle": 142.8008542651276,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.059732,
+    "angle": 140.9421485552631,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.079419,
+    "angle": 140.49838038168676,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.100986,
+    "angle": 146.80613233461514,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.122109,
+    "angle": 146.99345928369888,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.143157,
+    "angle": 147.9512768515101,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.165013,
+    "angle": 144.64418435170617,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.186188,
+    "angle": 139.7653491752901,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.207682,
+    "angle": 136.80567599104359,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.229895,
+    "angle": 134.83188368527166,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.250717,
+    "angle": 131.7811775817803,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.271456,
+    "angle": 130.99692816253435,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.292637,
+    "angle": 130.10660948361289,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.314895,
+    "angle": 126.79498548355193,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.335913,
+    "angle": 121.31747226223789,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.358767,
+    "angle": 121.23370154049059,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.379713,
+    "angle": 116.69226085888974,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.400166,
+    "angle": 111.66142154141036,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.421141,
+    "angle": 110.94911207113847,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.444428,
+    "angle": 107.71577627364701,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.465274,
+    "angle": 101.76645858464833,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.485635,
+    "angle": 99.59393610531143,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.506912,
+    "angle": 92.07452434660587,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.529809,
+    "angle": 87.80118753067312,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.550765,
+    "angle": 87.6448245858955,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.57115,
+    "angle": 81.78397150677588,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.591944,
+    "angle": 76.27428662543161,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.612498,
+    "angle": 73.46597228503175,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.632299,
+    "angle": 68.65858629144616,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 71.654249,
+    "angle": 60.84017891539701,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.674189,
+    "angle": 64.79559954797479,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.694109,
+    "angle": 64.89190782896269,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.713225,
+    "angle": 62.89469868993464,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.733902,
+    "angle": 58.775838657814376,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.755983,
+    "angle": 54.850121341294425,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.777022,
+    "angle": 53.04039490741797,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.798289,
+    "angle": 45.830271050868234,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.818826,
+    "angle": 45.92653144398234,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.840878,
+    "angle": 47.552496174703634,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.864114,
+    "angle": 55.29126991938547,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.884983,
+    "angle": 55.877281590916354,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.90464,
+    "angle": 56.13970362500591,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.925388,
+    "angle": 60.020494679691865,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.945865,
+    "angle": 64.68612402428158,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.9668,
+    "angle": 69.41378749415631,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 71.987688,
+    "angle": 78.23539426244417,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.009305,
+    "angle": 79.56512954895211,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.029876,
+    "angle": 85.99983162116001,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.05081,
+    "angle": 93.69035947237764,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.071106,
+    "angle": 97.09732335400588,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.091286,
+    "angle": 98.89824707108858,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.112961,
+    "angle": 103.48162403274459,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.133817,
+    "angle": 106.34227302349274,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.154101,
+    "angle": 108.12841288513913,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.175612,
+    "angle": 109.7487287514478,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.197331,
+    "angle": 117.33995758068488,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.217122,
+    "angle": 118.04142209258534,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.238777,
+    "angle": 124.24903285708278,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.259686,
+    "angle": 130.4808760215017,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.279481,
+    "angle": 129.92417360561632,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 72.30211,
+    "angle": 136.74906076718665,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.326134,
+    "angle": 141.0856955469809,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.346017,
+    "angle": 140.38675247692277,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.367556,
+    "angle": 142.08122634616888,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.388233,
+    "angle": 149.8929176040268,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.408292,
+    "angle": 150.4681247116445,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.428996,
+    "angle": 151.3869017025023,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.449213,
+    "angle": 153.77706847872457,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.470143,
+    "angle": 156.24335908288006,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.490882,
+    "angle": 157.20285208384098,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.511327,
+    "angle": 158.1746601353559,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.533797,
+    "angle": 151.3216770019839,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.555325,
+    "angle": 149.57803905641657,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.577218,
+    "angle": 149.80295068751363,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.598701,
+    "angle": 150.99153920171344,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.618724,
+    "angle": 150.701258520591,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.638509,
+    "angle": 151.0292566131026,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.660289,
+    "angle": 150.27868707384366,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.680801,
+    "angle": 148.7730354084985,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.701727,
+    "angle": 145.45585469574831,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.722764,
+    "angle": 143.9043048375152,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.743459,
+    "angle": 142.95041197672919,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.766954,
+    "angle": 143.6793774820068,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.787604,
+    "angle": 144.7725716563666,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.807865,
+    "angle": 144.49428450499886,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.829602,
+    "angle": 143.97531162679053,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.850795,
+    "angle": 146.13227424872716,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.871546,
+    "angle": 148.0059477305752,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.891633,
+    "angle": 149.65625053115932,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.91284,
+    "angle": 149.39059787363632,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.93423,
+    "angle": 149.5938241664197,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.95455,
+    "angle": 148.45657258767787,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.977623,
+    "angle": 146.41096152320068,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 72.999179,
+    "angle": 145.40285921528937,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.019498,
+    "angle": 141.80691823823744,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.03959,
+    "angle": 136.8947229317721,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.061892,
+    "angle": 136.9974481309069,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.082674,
+    "angle": 136.86090887385873,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.104347,
+    "angle": 133.46942492661321,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.125903,
+    "angle": 127.17815522123888,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.147902,
+    "angle": 126.21132922578403,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.169146,
+    "angle": 120.68034267758394,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.191721,
+    "angle": 113.51709370092648,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.211677,
+    "angle": 110.54832376591824,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.231904,
+    "angle": 109.0892630903204,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.251826,
+    "angle": 106.3290580186062,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.27169,
+    "angle": 102.97947966245793,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.291973,
+    "angle": 104.01731001169956,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.312842,
+    "angle": 100.3583538658937,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.334252,
+    "angle": 90.86261133044273,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.355649,
+    "angle": 89.0343679784177,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.376244,
+    "angle": 83.295852480935,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.398223,
+    "angle": 79.8613660601202,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.418014,
+    "angle": 80.09389376315382,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.438863,
+    "angle": 76.04550551089089,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.459989,
+    "angle": 70.73945141866804,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.479643,
+    "angle": 68.24889804321542,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 73.500313,
+    "angle": 62.79687114287466,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.523121,
+    "angle": 55.748199092590085,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.543079,
+    "angle": 54.69242564415315,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.566066,
+    "angle": 52.218851703403104,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.587257,
+    "angle": 51.05891222718401,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.60905,
+    "angle": 50.46198684407574,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.631261,
+    "angle": 49.796065905149284,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.652545,
+    "angle": 52.30114261259002,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.674637,
+    "angle": 53.02696121074363,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.695681,
+    "angle": 53.513238694105944,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.716875,
+    "angle": 54.97072204653153,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.738252,
+    "angle": 56.269682313818514,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.759817,
+    "angle": 57.15793631990506,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.780093,
+    "angle": 58.026857057246005,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.80053,
+    "angle": 57.307137527234076,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.824358,
+    "angle": 63.45936135363732,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.844666,
+    "angle": 65.93067515989435,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.865983,
+    "angle": 71.0922624897038,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.886739,
+    "angle": 71.03146238469844,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.906419,
+    "angle": 76.87068827996625,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.927775,
+    "angle": 86.08640186341236,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.94889,
+    "angle": 87.13339271853707,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.971347,
+    "angle": 95.15236292877563,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 73.992955,
+    "angle": 101.26761904292344,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.013241,
+    "angle": 101.56794760845062,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.035047,
+    "angle": 105.05443374154954,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.0567,
+    "angle": 110.82011224892398,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.076963,
+    "angle": 108.93853549271373,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.098426,
+    "angle": 111.58049598810798,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.118856,
+    "angle": 114.22524488750226,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.140234,
+    "angle": 120.91596622969261,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.161816,
+    "angle": 127.65497825483887,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.18158,
+    "angle": 128.52636561448548,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.202726,
+    "angle": 131.6542197774106,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.224082,
+    "angle": 134.9208897668644,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 74.245354,
+    "angle": 135.28374208620326,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.268322,
+    "angle": 138.9777110456858,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.28817,
+    "angle": 140.30790767367276,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.309388,
+    "angle": 143.71052922796383,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.330059,
+    "angle": 146.0296459448065,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.350061,
+    "angle": 148.53030256876602,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.370883,
+    "angle": 150.3252777776725,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.393201,
+    "angle": 153.0740948588832,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.414142,
+    "angle": 154.4252259956703,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.434199,
+    "angle": 155.9590272317476,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.456371,
+    "angle": 157.4714915229725,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.476635,
+    "angle": 155.75842771608555,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.498471,
+    "angle": 156.4685259209471,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.519153,
+    "angle": 157.69386667463112,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.541803,
+    "angle": 149.16148926878037,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.563819,
+    "angle": 145.66121630859166,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.585436,
+    "angle": 144.67888264217046,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.606642,
+    "angle": 146.78929189951938,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.628133,
+    "angle": 148.6524559868525,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.6489,
+    "angle": 147.66938829822251,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.670273,
+    "angle": 147.0128760125306,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.692343,
+    "angle": 144.70839605633304,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.713507,
+    "angle": 145.78842499616326,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.736881,
+    "angle": 145.59266305905922,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.758168,
+    "angle": 142.9534911761024,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.779952,
+    "angle": 139.4116777431013,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.80131,
+    "angle": 136.90995554885183,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.823145,
+    "angle": 132.954858206967,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.844157,
+    "angle": 132.6950737755554,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.864522,
+    "angle": 127.80868774298926,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.884394,
+    "angle": 128.0175111321628,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.905391,
+    "angle": 124.35138300147604,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.927387,
+    "angle": 124.22891096410602,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.950057,
+    "angle": 117.51150693619105,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.970464,
+    "angle": 110.4915859030278,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 74.991278,
+    "angle": 110.94671907323347,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.01063,
+    "angle": 107.15122760859411,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.031908,
+    "angle": 104.94178994071532,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.051859,
+    "angle": 104.05867984127863,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.073788,
+    "angle": 96.45979738143018,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.094721,
+    "angle": 86.57139781144431,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.114441,
+    "angle": 85.86799732970982,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.134587,
+    "angle": 79.09235679380716,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.156604,
+    "angle": 74.02592702172542,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.177361,
+    "angle": 74.62727345240748,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.199297,
+    "angle": 70.32101809870053,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 75.220214,
+    "angle": 63.19535947596173,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.242057,
+    "angle": 58.962571567035646,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.264063,
+    "angle": 52.81656947009498,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.283905,
+    "angle": 52.76969887129938,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.30516,
+    "angle": 52.1236384061874,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.325917,
+    "angle": 55.22149573276722,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.34618,
+    "angle": 54.05875464335588,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.36912,
+    "angle": 51.27243826694673,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.39072,
+    "angle": 50.433455079305816,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.410687,
+    "angle": 49.244579513298035,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.430704,
+    "angle": 53.31713054874028,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.45092,
+    "angle": 56.023154440261585,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.471375,
+    "angle": 57.02690881394649,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.492424,
+    "angle": 57.51918373609723,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.514464,
+    "angle": 54.11377954500748,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.535102,
+    "angle": 52.878891449164364,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.55731,
+    "angle": 55.28237299393899,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.577548,
+    "angle": 57.69362917933516,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.600008,
+    "angle": 62.894773961944146,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.620909,
+    "angle": 68.85752125342789,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.640975,
+    "angle": 72.93449637244792,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.661428,
+    "angle": 77.83141650298157,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.682021,
+    "angle": 79.6985036751673,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.702124,
+    "angle": 84.73734274229359,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.722254,
+    "angle": 85.70031288273402,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.74384,
+    "angle": 93.12194707669207,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.764704,
+    "angle": 99.30247225840212,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.786105,
+    "angle": 103.64648800296011,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.808893,
+    "angle": 104.51599602778617,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.829125,
+    "angle": 107.75695411861494,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.849,
+    "angle": 107.76014630937465,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.869241,
+    "angle": 108.78166160959137,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.88978,
+    "angle": 113.79394786189994,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.909341,
+    "angle": 116.28871121803765,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.929608,
+    "angle": 122.07460349723593,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.950462,
+    "angle": 122.05787736729094,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.969942,
+    "angle": 126.77197697409875,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 75.991814,
+    "angle": 132.7527670439744,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 76.012875,
+    "angle": 137.57294947731995,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.035819,
+    "angle": 138.88292888724843,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.056574,
+    "angle": 142.47300794990875,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.076479,
+    "angle": 141.57915228110355,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.097555,
+    "angle": 144.82509420623694,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.118144,
+    "angle": 145.69539857742464,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.138731,
+    "angle": 150.1175380120514,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.160918,
+    "angle": 150.28536827969634,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.181969,
+    "angle": 152.50419661525535,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.202498,
+    "angle": 155.0363109315144,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.225271,
+    "angle": 151.719868481315,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.247266,
+    "angle": 154.41503273301484,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.268436,
+    "angle": 149.94670211423886,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.28927,
+    "angle": 147.74763549056954,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.310495,
+    "angle": 146.8258501703082,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.331733,
+    "angle": 147.527286560261,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.352769,
+    "angle": 150.76905164341662,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.373392,
+    "angle": 150.20521593400701,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.394829,
+    "angle": 152.07630522522,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.416851,
+    "angle": 153.05479941925324,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.438374,
+    "angle": 151.81663093081454,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.460946,
+    "angle": 148.9714797269965,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.48147,
+    "angle": 145.89624982212328,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.504242,
+    "angle": 143.96470953022907,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.525664,
+    "angle": 144.6141476432051,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.547958,
+    "angle": 139.47986353878954,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.568845,
+    "angle": 137.85952826766388,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.589447,
+    "angle": 134.2505560884374,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.609595,
+    "angle": 132.5480125912649,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.63077,
+    "angle": 126.61002876343225,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.651423,
+    "angle": 125.11413621881049,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.672816,
+    "angle": 119.70968852603369,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.696,
+    "angle": 116.59690195045651,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.716446,
+    "angle": 114.8501748612104,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.736484,
+    "angle": 109.1031696195791,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.757297,
+    "angle": 104.57849119746282,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.776976,
+    "angle": 103.29928654807046,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.79967,
+    "angle": 100.28435159077154,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.821763,
+    "angle": 95.63931372002332,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.842389,
+    "angle": 95.34941811206866,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.863793,
+    "angle": 86.96734986926784,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.883911,
+    "angle": 85.51893763610805,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.905675,
+    "angle": 78.06870249656747,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.926243,
+    "angle": 79.32907716754586,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.946615,
+    "angle": 75.21616415651205,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.967154,
+    "angle": 68.28548037957137,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 76.987302,
+    "angle": 67.14916396057045,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.008406,
+    "angle": 59.1536516573837,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.03048,
+    "angle": 54.36347680248544,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.050546,
+    "angle": 54.17042929513048,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.070916,
+    "angle": 51.5627382113695,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.090863,
+    "angle": 49.81932570864177,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.112037,
+    "angle": 49.30672544847149,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.133473,
+    "angle": 50.48637715026337,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.155212,
+    "angle": 50.02246807521256,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.175636,
+    "angle": 48.74428851797056,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.197408,
+    "angle": 50.3643833821491,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.21756,
+    "angle": 51.1746083377764,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.238784,
+    "angle": 51.72783754579025,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.259262,
+    "angle": 52.401489242822024,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.28028,
+    "angle": 53.317134516406604,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.301203,
+    "angle": 60.04049328588403,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.324277,
+    "angle": 58.12040320796686,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.34757,
+    "angle": 57.76406656271278,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.369,
+    "angle": 60.13334893887942,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.38927,
+    "angle": 65.08215705092006,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.410673,
+    "angle": 68.811602793067,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.431504,
+    "angle": 74.75219886843901,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.452,
+    "angle": 74.8331949803532,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.473688,
+    "angle": 80.22194877658335,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.497114,
+    "angle": 88.42899793854052,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.518222,
+    "angle": 88.41722368084145,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.538592,
+    "angle": 93.70914973615035,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.56156,
+    "angle": 101.58089290781976,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.582494,
+    "angle": 101.07316618281871,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.603053,
+    "angle": 104.63030102086323,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.623527,
+    "angle": 107.28780112827279,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.644272,
+    "angle": 106.72456674014143,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.665301,
+    "angle": 107.62071675692185,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.685414,
+    "angle": 108.36345048766277,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.708447,
+    "angle": 112.03635592742123,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.728593,
+    "angle": 119.96907925332334,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.749238,
+    "angle": 121.49435096460572,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.770561,
+    "angle": 123.77837725479885,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.791887,
+    "angle": 124.88099818494172,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.817939,
+    "angle": 130.79110488166037,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.838792,
+    "angle": 132.27122894811595,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 77.860933,
+    "angle": 136.32539973306797,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.881626,
+    "angle": 137.8298184944755,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.902277,
+    "angle": 138.94011689640257,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.922704,
+    "angle": 142.53148115167278,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.94264,
+    "angle": 143.66066758065304,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.963874,
+    "angle": 148.90474090629846,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 77.985207,
+    "angle": 152.93585334348933,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.005163,
+    "angle": 152.36092095377003,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.024989,
+    "angle": 151.8805794719781,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.047278,
+    "angle": 152.77204508098288,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.068004,
+    "angle": 152.2183749536155,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.08952,
+    "angle": 151.6706151393892,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.110981,
+    "angle": 153.07975625619366,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.131912,
+    "angle": 152.96346943624607,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.152626,
+    "angle": 152.72820274648637,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.174219,
+    "angle": 151.67251675042414,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.196417,
+    "angle": 150.75509622230535,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.217092,
+    "angle": 150.77382623845526,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.238831,
+    "angle": 150.51182504684675,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.260412,
+    "angle": 149.49113577367018,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.280274,
+    "angle": 151.37849888876704,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.301013,
+    "angle": 148.4482251532787,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.322667,
+    "angle": 146.06713297883678,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.344915,
+    "angle": 145.03807941126058,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.365458,
+    "angle": 142.62531147620308,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.387305,
+    "angle": 138.68087235982543,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.408411,
+    "angle": 137.1848142205918,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.431051,
+    "angle": 134.49604623745893,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.452806,
+    "angle": 129.1986539151324,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.472775,
+    "angle": 128.5349369752759,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.493645,
+    "angle": 128.83003660319403,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.516027,
+    "angle": 124.4610799169123,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.537004,
+    "angle": 119.48563049065362,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.558874,
+    "angle": 118.57319634323845,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.581661,
+    "angle": 113.429076642572,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.602848,
+    "angle": 108.53160189173609,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.62656,
+    "angle": 105.19331055206794,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.64625,
+    "angle": 103.34458783660452,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.667519,
+    "angle": 102.08127604010564,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.687475,
+    "angle": 101.90135083047957,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.707996,
+    "angle": 93.32839593625373,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.729416,
+    "angle": 85.16051933538212,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.749787,
+    "angle": 85.9000623563658,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.771233,
+    "angle": 77.32272731722402,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.794068,
+    "angle": 72.03696728008724,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.815536,
+    "angle": 72.93568448260196,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.835229,
+    "angle": 67.73104516100764,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 78.856791,
+    "angle": 60.0993238657134,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 78.878415,
+    "angle": 59.41228419419708,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 78.898374,
+    "angle": 55.614045517753354,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 78.918746,
+    "angle": 53.360125660515486,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 78.939796,
+    "angle": 52.313566321958625,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 78.961757,
+    "angle": 56.19453361282832,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 78.981641,
+    "angle": 53.951632595632034,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.00322,
+    "angle": 57.49371490892239,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.024369,
+    "angle": 59.148187213944794,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.048166,
+    "angle": 58.45075551074338,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.071445,
+    "angle": 61.75348180799519,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.092895,
+    "angle": 62.397738802588215,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.112552,
+    "angle": 63.1637465244048,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.134072,
+    "angle": 66.74639080409602,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.154619,
+    "angle": 69.90833752297618,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.174814,
+    "angle": 68.82350193880816,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.195249,
+    "angle": 73.86472166614581,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.216203,
+    "angle": 81.96770483035331,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.236297,
+    "angle": 83.74788683275116,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.257823,
+    "angle": 91.77845707810721,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.27871,
+    "angle": 94.85856276052068,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.302049,
+    "angle": 99.10346935538894,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.322585,
+    "angle": 101.23090233006423,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.34388,
+    "angle": 104.33367042711616,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.36404,
+    "angle": 108.26727308898246,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.383483,
+    "angle": 107.15244740496125,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.405042,
+    "angle": 110.00435606157716,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.426059,
+    "angle": 114.36883615249401,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.445614,
+    "angle": 115.5330232510218,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.467067,
+    "angle": 119.65413253545815,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.487894,
+    "angle": 123.68136450264788,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.508066,
+    "angle": 128.35321699051147,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.530223,
+    "angle": 134.31447416743683,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.550512,
+    "angle": 133.83244322731173,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 79.571421,
+    "angle": 138.42753482336045,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.592133,
+    "angle": 141.37345817796518,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.612002,
+    "angle": 142.9367430874562,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.633262,
+    "angle": 147.629807403258,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.654361,
+    "angle": 149.48449989366316,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.674685,
+    "angle": 150.56219131056562,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.694741,
+    "angle": 152.21151632981588,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.715808,
+    "angle": 154.16574542537273,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.73899,
+    "angle": 156.45187600751433,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.760304,
+    "angle": 157.81918462974585,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.7808,
+    "angle": 155.93854939688234,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.800303,
+    "angle": 156.44424105275075,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.821158,
+    "angle": 154.20875737828402,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.842037,
+    "angle": 153.8941353901371,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.86411,
+    "angle": 153.047270171867,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.885508,
+    "angle": 152.9103547013513,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.90624,
+    "angle": 152.22585735103965,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.927694,
+    "angle": 150.79279333031658,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.947091,
+    "angle": 149.9533623735358,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.968346,
+    "angle": 144.86921351153748,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 79.989611,
+    "angle": 136.13732743456595,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.010543,
+    "angle": 133.9464428516606,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.031653,
+    "angle": 129.89798975096468,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.052957,
+    "angle": 124.49952096143268,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.073956,
+    "angle": 123.51841067665576,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.094515,
+    "angle": 122.4258361443661,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.11472,
+    "angle": 121.89804331913683,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.135332,
+    "angle": 111.6961376436554,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.159661,
+    "angle": 112.25375313984955,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.18063,
+    "angle": 108.35458534137976,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.201395,
+    "angle": 105.22019543661963,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.221896,
+    "angle": 106.12808602810075,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.242676,
+    "angle": 103.92383463929583,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.264508,
+    "angle": 99.05511556683533,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.285187,
+    "angle": 97.78079112358917,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.305765,
+    "angle": 92.79102161942491,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.326922,
+    "angle": 86.44340768325046,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.347402,
+    "angle": 84.37747830160394,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.368302,
+    "angle": 79.914194671118,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.390598,
+    "angle": 75.96729727348999,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.41112,
+    "angle": 75.65182969403116,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.431903,
+    "angle": 69.83536102771299,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 80.454712,
+    "angle": 63.1033141058042,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.476503,
+    "angle": 61.95805857369092,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.498703,
+    "angle": 56.98185263071242,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.519287,
+    "angle": 55.855142522944426,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.542406,
+    "angle": 52.74260590674532,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.563562,
+    "angle": 50.090832832005205,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.583515,
+    "angle": 49.90907773365881,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.606085,
+    "angle": 51.74223408052903,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.629162,
+    "angle": 52.11301242628762,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.648849,
+    "angle": 52.08798815756536,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.670761,
+    "angle": 52.49156394981019,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.692568,
+    "angle": 53.885286220736745,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.712176,
+    "angle": 56.26905308378726,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.734567,
+    "angle": 58.584839022680086,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.755814,
+    "angle": 62.63833845264755,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.77742,
+    "angle": 64.7153664537852,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.798286,
+    "angle": 71.79893362351373,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.821109,
+    "angle": 78.47724857768348,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.843062,
+    "angle": 80.80857199498423,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.864031,
+    "angle": 88.4597254180924,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.884869,
+    "angle": 91.43332843406033,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.90683,
+    "angle": 100.22891695017434,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.927492,
+    "angle": 100.78773059730541,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.948336,
+    "angle": 105.88785299522048,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.970116,
+    "angle": 108.7918347156706,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 80.991494,
+    "angle": 108.36121614106412,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.012283,
+    "angle": 112.61693856190543,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.035595,
+    "angle": 115.47594084271189,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.056887,
+    "angle": 120.56588504292982,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.076738,
+    "angle": 120.20872049824888,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.098671,
+    "angle": 122.4658054910306,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.119927,
+    "angle": 126.23182764151888,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.139916,
+    "angle": 131.15732780549578,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.162681,
+    "angle": 133.55924029440786,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 81.184042,
+    "angle": 139.37021645014187,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.204406,
+    "angle": 140.49041525143804,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.225893,
+    "angle": 143.96893394378122,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.248831,
+    "angle": 147.2306123211021,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.268631,
+    "angle": 146.52664893628204,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.289093,
+    "angle": 146.45945578298216,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.310232,
+    "angle": 148.47149250985865,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.330789,
+    "angle": 151.91811387893762,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.353514,
+    "angle": 146.4900762681231,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.375661,
+    "angle": 147.6715310529758,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.398429,
+    "angle": 148.56811754619545,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.41939,
+    "angle": 147.77164456928915,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.440194,
+    "angle": 149.10264559737743,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.463109,
+    "angle": 148.20956908308108,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.484153,
+    "angle": 147.45907877118069,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.507638,
+    "angle": 146.80962882548005,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.528726,
+    "angle": 145.80138587526483,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.548949,
+    "angle": 144.1363308679684,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.57037,
+    "angle": 141.63833282362268,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.590558,
+    "angle": 133.74453706782052,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.61081,
+    "angle": 129.917576349865,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.631936,
+    "angle": 126.46915941479973,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.65241,
+    "angle": 122.71112801747893,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.67269,
+    "angle": 122.29269316873199,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.695688,
+    "angle": 123.78890148289567,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.716528,
+    "angle": 117.65410661205351,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.737553,
+    "angle": 112.89739006480728,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.757565,
+    "angle": 115.0362264258953,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.778039,
+    "angle": 110.60658916777506,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.799073,
+    "angle": 108.09582632686192,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.81941,
+    "angle": 106.30122937477188,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.841212,
+    "angle": 104.65019672248937,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.863727,
+    "angle": 98.95421290815365,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.88432,
+    "angle": 97.25888856572512,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.906726,
+    "angle": 89.10883244625123,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.932189,
+    "angle": 83.59998428811822,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.952342,
+    "angle": 78.5649149748532,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.972341,
+    "angle": 78.5368127150549,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 81.992184,
+    "angle": 74.25671152694322,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.013564,
+    "angle": 72.19806593288362,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.033518,
+    "angle": 67.69062472252021,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.054732,
+    "angle": 60.8254313160855,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.075001,
+    "angle": 60.43069178393548,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.095711,
+    "angle": 58.918837363799895,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.115449,
+    "angle": 53.88761733513359,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.137798,
+    "angle": 50.46691573472429,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.161244,
+    "angle": 54.120125900689956,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.181459,
+    "angle": 53.2716247953886,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.201593,
+    "angle": 57.95693388820247,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.222259,
+    "angle": 59.93962441729026,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.242031,
+    "angle": 61.56714325382293,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.263268,
+    "angle": 64.15793187054919,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.282983,
+    "angle": 67.08067847828374,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.303031,
+    "angle": 70.63544835321892,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.324305,
+    "angle": 71.66111075508248,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.344327,
+    "angle": 75.62669331672213,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.36731,
+    "angle": 78.35583163859415,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.388158,
+    "angle": 85.13103221053944,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.409541,
+    "angle": 87.03967185993181,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.429676,
+    "angle": 95.41346221239108,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.450862,
+    "angle": 101.38156877073642,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.471299,
+    "angle": 103.05234429693718,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.491947,
+    "angle": 100.54216014898954,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.514824,
+    "angle": 106.06356094022061,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.536204,
+    "angle": 110.62289375803235,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.560463,
+    "angle": 117.36744436999517,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.581233,
+    "angle": 120.69030677777423,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.60249,
+    "angle": 128.22153524350875,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.623441,
+    "angle": 128.98166022073403,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.644094,
+    "angle": 134.03529902588178,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 82.665998,
+    "angle": 139.10654750230933,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.687575,
+    "angle": 139.1438110298723,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.708075,
+    "angle": 142.68383235259267,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.73127,
+    "angle": 144.06050314909993,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.751208,
+    "angle": 147.07696371597956,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.771981,
+    "angle": 150.31514052138027,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.79443,
+    "angle": 152.11733273342338,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.816323,
+    "angle": 155.56653758237226,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.838057,
+    "angle": 153.30717142128046,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.858714,
+    "angle": 153.909561465834,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.879937,
+    "angle": 153.76743529529438,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.900844,
+    "angle": 147.62471540049705,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.921526,
+    "angle": 146.35488780903614,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.943247,
+    "angle": 147.4296888985284,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.964024,
+    "angle": 147.21761388673895,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 82.984511,
+    "angle": 147.36100000192636,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.007337,
+    "angle": 147.90718139522735,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.029199,
+    "angle": 145.34918588856635,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.049104,
+    "angle": 145.47382469165566,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.070866,
+    "angle": 144.07452520050097,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.096065,
+    "angle": 140.90221577431947,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.11749,
+    "angle": 139.84257870838246,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.138368,
+    "angle": 138.1229956418631,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.160302,
+    "angle": 130.93938579527133,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.179939,
+    "angle": 130.24652065857055,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.200744,
+    "angle": 126.08099499328624,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.223248,
+    "angle": 120.21547238280097,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.243547,
+    "angle": 121.5277520246135,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.263958,
+    "angle": 117.67486800105696,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.284374,
+    "angle": 118.24586519560873,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.305513,
+    "angle": 112.23334848820406,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.326242,
+    "angle": 111.31517622819284,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.347895,
+    "angle": 108.46675504780332,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.369357,
+    "angle": 104.6979375495609,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.390277,
+    "angle": 103.4672187826921,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.409834,
+    "angle": 101.0444505323858,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.433221,
+    "angle": 91.51401570598055,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.454322,
+    "angle": 91.09518901265233,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.47475,
+    "angle": 84.77456311589715,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.4955,
+    "angle": 79.36161775810598,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.515304,
+    "angle": 79.30728548144478,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.535658,
+    "angle": 75.57374713572737,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.557797,
+    "angle": 68.39984296559736,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.578273,
+    "angle": 65.85686889923653,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 83.59973,
+    "angle": 57.607436952037006,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.621508,
+    "angle": 51.492055666280265,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.641341,
+    "angle": 53.57990425719905,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.664907,
+    "angle": 51.66494495294379,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.685017,
+    "angle": 50.85088844501319,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.704775,
+    "angle": 51.79916051829951,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.726003,
+    "angle": 54.384141893967524,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.746737,
+    "angle": 55.49130248428057,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.766383,
+    "angle": 57.98529972230613,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.786688,
+    "angle": 57.362091430942066,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.808024,
+    "angle": 58.08566502897374,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.829816,
+    "angle": 59.29172397599657,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.850136,
+    "angle": 58.54368661286345,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.873788,
+    "angle": 58.455257267593836,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.896891,
+    "angle": 62.359231563552655,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.919128,
+    "angle": 63.97313364242477,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.939675,
+    "angle": 69.04559817695372,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.961525,
+    "angle": 75.63349742632282,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 83.982201,
+    "angle": 78.83461324578043,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.003208,
+    "angle": 85.54660000618395,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.024577,
+    "angle": 97.4347062667954,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.045643,
+    "angle": 101.18506744980058,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.066666,
+    "angle": 105.10366013210648,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.08711,
+    "angle": 106.42210482468604,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.109501,
+    "angle": 108.98785386268474,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.130065,
+    "angle": 113.45113084765678,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.150674,
+    "angle": 116.83953526931802,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.171085,
+    "angle": 122.31164562995934,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.19213,
+    "angle": 123.57028672053802,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.213424,
+    "angle": 129.3053593787827,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.234672,
+    "angle": 132.80005610402523,
+    "phase": "down",
+    "visible": true
+  },
+  {
+    "t": 84.258288,
+    "angle": 137.170622219697,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.279987,
+    "angle": 138.95799976550617,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.302042,
+    "angle": 146.05915963112884,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.324943,
+    "angle": 150.5902333199131,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.347521,
+    "angle": 152.47706135651308,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.368619,
+    "angle": 154.37710855741298,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.389048,
+    "angle": 155.6974997923037,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.409428,
+    "angle": 156.86468972728358,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.430507,
+    "angle": 155.92986467435628,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.453184,
+    "angle": 154.97290300880135,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.473611,
+    "angle": 154.57585723850357,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.495428,
+    "angle": 154.13872502124906,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.516009,
+    "angle": 153.37678604718286,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.538836,
+    "angle": 145.179290062649,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.561199,
+    "angle": 146.84378442953488,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.581317,
+    "angle": 146.77566791468723,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.602318,
+    "angle": 147.70106510965869,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.623226,
+    "angle": 147.73636019526253,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.643665,
+    "angle": 148.1106175359833,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.665353,
+    "angle": 149.4804965662977,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.686252,
+    "angle": 150.16176119098054,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.706378,
+    "angle": 151.93792210156968,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.729005,
+    "angle": 144.90049828140914,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.750535,
+    "angle": 141.06543137783925,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.771456,
+    "angle": 143.35915852663328,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.792512,
+    "angle": 140.23811849050978,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.812833,
+    "angle": 139.53871974042718,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.833527,
+    "angle": 139.28062031446095,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.85478,
+    "angle": 139.47492273274034,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.876005,
+    "angle": 138.73159011127953,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.897747,
+    "angle": 139.2501698252555,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.918666,
+    "angle": 138.43949899455396,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.939693,
+    "angle": 139.0334014342844,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.96273,
+    "angle": 139.7817893383579,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 84.982184,
+    "angle": 141.38498097180164,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.00371,
+    "angle": 142.8485009004557,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.025584,
+    "angle": 144.5180103488493,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.046281,
+    "angle": 144.9019629518975,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.067887,
+    "angle": 146.76028450485586,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.088148,
+    "angle": 148.0938900588729,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.108875,
+    "angle": 148.48070474260308,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.129305,
+    "angle": 148.6547705559817,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.149997,
+    "angle": 149.1915329123346,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.175742,
+    "angle": 150.9277295306302,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.198592,
+    "angle": 152.88260275010998,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.219139,
+    "angle": 153.19482274363992,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.238973,
+    "angle": 153.203778412626,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.261022,
+    "angle": 155.10085845671188,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.281883,
+    "angle": 154.87360110247783,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.304029,
+    "angle": 155.1669414543848,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.325896,
+    "angle": 154.87779259094648,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.346842,
+    "angle": 158.6040849115368,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.368337,
+    "angle": 160.9834494076012,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.390597,
+    "angle": 159.65917890418072,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.411035,
+    "angle": 158.76939462896024,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.431404,
+    "angle": 160.57553947276674,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.452084,
+    "angle": 160.92506079004116,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.472703,
+    "angle": 162.7659574684644,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.497198,
+    "angle": 162.2874993982174,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.518902,
+    "angle": 160.87130919984946,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.538657,
+    "angle": 162.06893336991814,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.560159,
+    "angle": 162.4916225759493,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.581187,
+    "angle": 162.81269404465172,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.60171,
+    "angle": 162.86454571450116,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.626152,
+    "angle": 162.27187118150772,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.649385,
+    "angle": 159.00455828964692,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.670272,
+    "angle": 160.69511142916474,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.690854,
+    "angle": 161.15113481866467,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.711745,
+    "angle": 159.3841210948673,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.734057,
+    "angle": 157.48893429764556,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.756928,
+    "angle": 160.27219807433735,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.778121,
+    "angle": 159.0900135127777,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.798943,
+    "angle": 160.04436137352474,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.821322,
+    "angle": 161.09743722655344,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.84295,
+    "angle": 160.96403518291154,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.863325,
+    "angle": 160.93371575323067,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.882851,
+    "angle": 160.6878774280609,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.903649,
+    "angle": 160.3251930251178,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.925018,
+    "angle": 159.74919482011742,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.946237,
+    "angle": 160.2280117666102,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.967757,
+    "angle": 160.30851907644148,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 85.988431,
+    "angle": 162.0782296414736,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.009103,
+    "angle": 162.72490620582897,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.029711,
+    "angle": 162.566525673893,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.050726,
+    "angle": 161.99497564785415,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.071166,
+    "angle": 161.63225489824356,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.091122,
+    "angle": 161.70709568807274,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.111539,
+    "angle": 161.5976355130428,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.132148,
+    "angle": 161.4878229693386,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.156072,
+    "angle": 161.40309125775175,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.176781,
+    "angle": 160.91730081442105,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.198191,
+    "angle": 160.59680047921228,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.21837,
+    "angle": 160.3230962213717,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.240106,
+    "angle": 160.04671646006724,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.262671,
+    "angle": 160.1749196851253,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.282589,
+    "angle": 160.15781309670015,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.303519,
+    "angle": 160.46214214046807,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.324931,
+    "angle": 159.96338302599057,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.345912,
+    "angle": 160.16328710508265,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.368191,
+    "angle": 160.43551630103528,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.389452,
+    "angle": 160.36055061620132,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.410045,
+    "angle": 160.9175121346967,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.43262,
+    "angle": 160.79738034621414,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.455503,
+    "angle": 160.28384235905395,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.476247,
+    "angle": 158.9674028098273,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.499066,
+    "angle": 158.91528639341743,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.519457,
+    "angle": 158.463361426619,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.540388,
+    "angle": 158.0539505662501,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.564161,
+    "angle": 158.90669470948265,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.585565,
+    "angle": 159.2679654907427,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.605813,
+    "angle": 159.33104131313348,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.626404,
+    "angle": 159.3911207970928,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.646259,
+    "angle": 159.46952868767596,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.666738,
+    "angle": 159.15974744733563,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.687124,
+    "angle": 158.96789889744187,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.70781,
+    "angle": 158.74059472706566,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.731845,
+    "angle": 158.6707408780618,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.752858,
+    "angle": 158.660007265851,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.773521,
+    "angle": 158.37574138704773,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.795133,
+    "angle": 158.0397715454119,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.815088,
+    "angle": 157.63676077311166,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.834886,
+    "angle": 159.19228879325055,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.856178,
+    "angle": 159.305347915174,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.876601,
+    "angle": 159.56675408407233,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.896331,
+    "angle": 160.32837575436645,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.917474,
+    "angle": 160.1372814828224,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.939952,
+    "angle": 159.7194488135875,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.961739,
+    "angle": 159.1759911254095,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 86.981736,
+    "angle": 159.00822368159203,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 87.002476,
+    "angle": 158.8260475814566,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 87.024086,
+    "angle": 158.99603727442604,
+    "phase": "up",
+    "visible": true
+  },
+  {
+    "t": 87.048535,
+    "angle": 158.88472329698453,
+    "phase": "up",
+    "visible": true
+  }
+]
