@@ -23,6 +23,20 @@ const statusEl = document.getElementById("status")
 if (!statusEl) throw new Error("No element with id status")
 if (!video) throw new Error("No element with id camera_video")
 if (!canvas) throw new Error("No element with id overlay")
+
+let recording = false
+
+if (import.meta.env.DEV) {
+  const recordBtn = document.createElement("button")
+  recordBtn.textContent = "Start recording"
+  document.getElementById("app")!.append(recordBtn)
+
+  recordBtn.addEventListener("click", () => {
+    recording = !recording
+    recordBtn.textContent = recording ? "Stop and Download" : "Start recording"
+  })
+}
+
 try {
     const stream = await navigator.mediaDevices.getUserMedia({ video: true })
     video.srcObject = stream
