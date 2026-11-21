@@ -36,6 +36,10 @@ if (import.meta.env.DEV) {
   recordBtn.addEventListener("click", () => {
     recording = !recording
     recordBtn.textContent = recording ? "Stop and Download" : "Start recording"
+    if(!recording) {
+      downloadJson(samples, "set.json")
+      samples.length = 0
+    }
   })
 }
 
@@ -177,3 +181,12 @@ function angleAt(a: { x: number; y: number }, b: { x: number; y: number }, c: { 
   return angle * 180 / Math.PI
 }
 
+function downloadJson(data: unknown, filename: string) {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" })
+  const url = URL.createObjectURL(blob)
+  const a = document.createElement("a")
+  a.href = url
+  a.download = filename
+  a.click()
+  URL.revokeObjectURL(url)
+}
